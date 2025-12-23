@@ -1,0 +1,5 @@
+{
+  "name": "Lullaby Mix Studio",
+  "description": "An AI-powered video generator that creates a calming, scene-by-scene animated lullaby sequence using Gemini Veo models. Perfect for creating long-form sleep-inducing visual content.",
+  "requestFramePermissions": []
+}
